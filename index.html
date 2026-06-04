@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر المستعمل</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma, Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#0084ff;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:20px;
+}
+
+.product{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.product img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:15px;
+}
+
+.product-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#0084ff;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.desc{
+    color:#555;
+    margin-bottom:15px;
+}
+
+.whatsapp{
+    display:block;
+    text-decoration:none;
+    text-align:center;
+    background:#25D366;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>متجر المستعمل</h1>
+    <p>بيع وشراء المنتجات المستعملة</p>
+</header>
+
+<div class="container">
+
+    <div class="products">
+
+        <!-- منتج 1 -->
+        <div class="product">
+            <img src="https://via.placeholder.com/400x300" alt="منتج">
+            <div class="product-info">
+                <h3>هاتف سامسونج مستعمل</h3>
+                <div class="price">80 دينار</div>
+                <div class="desc">
+                    حالة ممتازة مع الشاحن الأصلي.
+                </div>
+                <a class="whatsapp"
+                   href="https://wa.me/9627XXXXXXXX"
+                   target="_blank">
+                   تواصل واتساب
+                </a>
+            </div>
+        </div>
+
+        <!-- منتج 2 -->
+        <div class="product">
+            <img src="https://via.placeholder.com/400x300" alt="منتج">
+            <div class="product-info">
+                <h3>لابتوب مستعمل</h3>
+                <div class="price">150 دينار</div>
+                <div class="desc">
+                    نظيف ويعمل بكفاءة عالية.
+                </div>
+                <a class="whatsapp"
+                   href="https://wa.me/9627XXXXXXXX"
+                   target="_blank">
+                   تواصل واتساب
+                </a>
+            </div>
+        </div>
+
+        <!-- منتج 3 -->
+        <div class="product">
+            <img src="https://via.placeholder.com/400x300" alt="منتج">
+            <div class="product-info">
+                <h3>طاولة مكتب</h3>
+                <div class="price">35 دينار</div>
+                <div class="desc">
+                    بحالة جيدة جداً.
+                </div>
+                <a class="whatsapp"
+                   href="https://wa.me/9627XXXXXXXX"
+                   target="_blank">
+                   تواصل واتساب
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2026
+</footer>
+
+</body>
+</html>
